@@ -102,3 +102,104 @@ html[data-theme="dark"] .name-gate{background:rgba(8,13,20,.84)}
 .theme-choice.selected{border-color:var(--accent-custom)!important;box-shadow:0 0 0 2px var(--accent-soft)!important}
 html[data-theme="dark"] .nav-item.active{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
 html[data-theme="dark"] .nav-item:hover{background:var(--accent-soft)!important}
+
+
+/* === DormEase readability and theme consistency pass === */
+/* Keep native controls and dialog surfaces in sync with the selected theme. */
+html{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
+
+/* Dialog / laundry batch details: prevent light text on pale metric cards. */
+.dialog-card{background:var(--white);color:var(--ink)}
+.dialog-card h2{color:var(--ink);font-size:21px;font-weight:800}
+.dialog-card p{color:var(--muted);font-size:13px;line-height:1.65}
+.dialog-card .eyebrow{color:var(--accent-custom)!important;font-weight:800}
+.mini-metric{background:#f1f4f7;color:#263342;border:1px solid #e5eaf0}
+.mini-metric small{color:#596777;font-size:11px;font-weight:600}
+.mini-metric b{color:#202b39;font-size:18px;font-weight:800}
+.dialog-card .field label{color:#344254;font-size:12px;font-weight:700}
+.dialog-card .field input{background:#fff;color:#202b39;border-color:#d5dee6;font-size:14px;font-weight:600}
+.dialog-card .hint{color:#596777;font-size:11px;line-height:1.6}
+.dialog-card .btn-outline{background:#fff;color:#344254;border-color:#cbd5df}
+.close{color:#647282}
+.close:hover{background:#edf1f5;color:#263342}
+
+/* Dark theme: explicit foreground/background pairs for every common content type. */
+html[data-theme="dark"] .dialog-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .quick-card,
+html[data-theme="dark"] .customize-panel,
+html[data-theme="dark"] .student-info-grid>div{background:var(--white);color:var(--ink)}
+html[data-theme="dark"] .dialog-card h2,
+html[data-theme="dark"] .dialog-card .mini-metric b,
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .card-head h2,
+html[data-theme="dark"] .quick-card b,
+html[data-theme="dark"] .issue-row b,
+html[data-theme="dark"] .student-info-grid b,
+html[data-theme="dark"] .customize-head h2,
+html[data-theme="dark"] .customize-options h3{color:var(--ink)}
+html[data-theme="dark"] .dialog-card p,
+html[data-theme="dark"] .dialog-card .hint,
+html[data-theme="dark"] .card-head p,
+html[data-theme="dark"] .quick-card small,
+html[data-theme="dark"] .issue-row p,
+html[data-theme="dark"] .row-meta,
+html[data-theme="dark"] .student-info-grid small,
+html[data-theme="dark"] .customize-head p,
+html[data-theme="dark"] .empty{color:#c0cad6}
+html[data-theme="dark"] .mini-metric{background:#263446;color:#edf2f7;border:1px solid #405064}
+html[data-theme="dark"] .mini-metric small{color:#c0cad6}
+html[data-theme="dark"] .mini-metric b{color:#f5f8fc}
+html[data-theme="dark"] .dialog-card .field label,
+html[data-theme="dark"] .field label,
+html[data-theme="dark"] .name-card label{color:#e3eaf2}
+html[data-theme="dark"] .dialog-card .field input,
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field select,
+html[data-theme="dark"] .field textarea,
+html[data-theme="dark"] .name-card input{background:#172231;color:#f1f5f9;border-color:#536477}
+html[data-theme="dark"] .dialog-card .field input::placeholder,
+html[data-theme="dark"] .field input::placeholder,
+html[data-theme="dark"] .field textarea::placeholder,
+html[data-theme="dark"] .name-card input::placeholder{color:#aeb9c7;opacity:1}
+html[data-theme="dark"] .dialog-card .btn-outline{background:#263446;color:#f1f5f9;border-color:#536477}
+html[data-theme="dark"] .close{color:#c0cad6}
+html[data-theme="dark"] .close:hover{background:#35465a;color:#fff}
+html[data-theme="dark"] th{color:#c0cad6}
+html[data-theme="dark"] td{color:#d6dee8;border-color:#354354}
+html[data-theme="dark"] .batch-name{color:#f1f5f9}
+html[data-theme="dark"] .sub-id{color:#b5c0cd}
+html[data-theme="dark"] .stat-label,
+html[data-theme="dark"] .stat-note{color:#c0cad6}
+html[data-theme="dark"] .stat-note strong{color:var(--accent-custom)}
+html[data-theme="dark"] .field input:focus,
+html[data-theme="dark"] .field select:focus,
+html[data-theme="dark"] .field textarea:focus,
+html[data-theme="dark"] .name-card input:focus{border-color:var(--accent-custom);box-shadow:0 0 0 3px var(--accent-soft)}
+html[data-theme="dark"] .progress{background:#354354}
+html[data-theme="dark"] .issue-row,
+html[data-theme="dark"] .schedule-row{border-color:#354354}
+html[data-theme="dark"] .notice{background:#1c3045;border-color:#34516d;color:#d2e4f7}
+html[data-theme="dark"] .help-card{background:#263446}
+html[data-theme="dark"] .help-card p{color:#c0cad6}
+html[data-theme="dark"] footer{border-color:#354354;color:#b7c2cf}
+html[data-theme="dark"] .btn-light{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
+html[data-theme="dark"] .text-link,
+html[data-theme="dark"] .change-user{color:var(--accent-custom)!important}
+
+/* Larger, sturdier small text across the interface. */
+.field label{font-size:12px}
+.field input,.field select,.field textarea{font-size:13px}
+.hint{font-size:11px}
+th{font-size:11px}
+td{font-size:12px}
+.sub-id{font-size:11px}
+.badge{font-size:10px}
+@media(max-width:700px){
+ .dialog-card{padding:22px 18px}
+ .dialog-card .metric-row{gap:7px}
+ .dialog-card .mini-metric{padding:10px 8px}
+ .dialog-card .mini-metric small{font-size:10px}
+ .dialog-card .mini-metric b{font-size:16px}
+}
