@@ -1,42 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#173f43"><meta name="description" content="DormEase student hostel laundry and room cleaning portal">
-<title>DormEase | Student Hostel Services</title><link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DormEase | Hostel Services</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="app-shell">
   <aside class="sidebar">
-    <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">D</span><span>DormEase<small>STUDENT SERVICES</small></span></a>
-    <div class="side-label">MENU</div>
-    <nav aria-label="Main navigation">
-      <button class="nav-item active" data-page="dashboard"><span>⌂</span> Overview</button>
-      <button class="nav-item" data-page="laundry"><span>◌</span> Laundry</button>
-      <button class="nav-item" data-page="cleaning"><span>▦</span> Cleaning</button>
-      <button class="nav-item" data-page="issues"><span>✳</span> Help & issues</button>
+    <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">D</span><span>DormEase<small>HOSTEL SERVICES</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-item" data-page="laundry"><span>◌</span> Laundry tracking</button>
+      <button class="nav-item" data-page="cleaning"><span>⌂</span> Cleaning schedule</button>
+      <button class="nav-item" data-page="issues"><span>✳</span> Report an issue</button>
     </nav>
-    <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><b>Need a hand?</b><p>Keep your hostel services organised in one place.</p></div>
-      <div class="profile"><div class="avatar" id="profileAvatar">S</div><div class="profile-info"><b id="profileName">Student</b><small id="profileMeta">Student portal</small><button class="change-user" type="button" onclick="changeUser()">Switch student</button></div><span class="online-dot"></span></div>
+    <div class="sidebar-bottom">
+      <div class="help-card"><span class="help-icon">?</span><b>Need a hand?</b><p>Keep your hostel services organised in one place.</p></div>
+      <div class="profile"><div class="avatar" id="profileAvatar">D</div><div class="profile-info"><b id="profileName">Student</b><small>Student portal</small><button class="change-user" type="button" onclick="changeUser()">Change user</button></div><span class="online-dot"></span></div>
     </div>
   </aside>
   <main class="main">
-    <header class="topbar"><div class="mobile-brand"><span class="brand-mark">D</span> DormEase</div><div class="breadcrumb">Student portal <span>/</span> <b id="crumb">Overview</b></div><div class="top-actions"><span class="today" id="todayLabel"></span><div class="avatar small" id="topAvatar">S</div><button class="logout-btn" onclick="logout()" type="button">Log out</button></div></header>
+    <header class="topbar"><div class="mobile-brand"><span class="brand-mark">D</span> DormEase</div><div class="breadcrumb">Workspace <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-actions"><span class="today" id="todayLabel"></span><button class="icon-btn" title="Notifications" aria-label="Notifications">♧<i></i></button><div class="avatar small" id="topAvatar">D</div></div></header>
     <section id="view" class="content"></section>
-    <footer><span>© 2026 DormEase · Student portal prototype</span><span>Making hostel routines easier <b>✦</b></span></footer>
+    <footer> <span>© 2026 DormEase prototype</span><span>Made for a smoother hostel routine <b>✦</b></span></footer>
   </main>
 </div>
-<nav class="mobile-nav" aria-label="Mobile navigation"><button class="active" data-page="dashboard"><span>⌂</span>Home</button><button data-page="laundry"><span>◌</span>Laundry</button><button data-page="cleaning"><span>▦</span>Cleaning</button><button data-page="issues"><span>✳</span>Help</button></nav>
 <div id="nameGate" class="name-gate visible" aria-modal="true" role="dialog" aria-labelledby="loginTitle">
- <div class="name-card"><div class="brand-mark name-logo">D</div><p class="eyebrow">YOUR HOSTEL, SIMPLIFIED</p><h1 id="loginTitle">Welcome to DormEase</h1><p>Enter your student details to access your hostel services.</p>
-  <form id="nameForm">
-   <div class="login-field"><label for="visitorName">Full name</label><input id="visitorName" type="text" maxlength="60" placeholder="e.g. Rupal Hada" autocomplete="name" required></div>
-   <div class="login-field"><label for="visitorEmail">College email</label><input id="visitorEmail" type="email" maxlength="100" placeholder="name@college.edu" autocomplete="email" required></div>
-   <div class="login-row"><div class="login-field"><label for="hostelBlock">Hostel / Block</label><input id="hostelBlock" type="text" maxlength="30" placeholder="e.g. Block A" required></div><div class="login-field"><label for="roomNumber">Room number</label><input id="roomNumber" type="text" maxlength="15" placeholder="e.g. 204" required></div></div>
-   <div class="login-field"><label for="laundryStudentId">Allotted Laundry ID</label><input id="laundryStudentId" type="text" inputmode="numeric" maxlength="12" placeholder="Enter your allotted ID" required><small>Use the unique ID already allotted by your hostel (e.g. 136).</small></div>
-   <button class="btn btn-primary login-submit" type="submit">Continue to dashboard <span>↗</span></button>
-  </form><small class="privacy-note">Demo login only. Details are kept in this browser tab for this session; this is not college email verification.</small>
- </div>
+  <div class="name-card login-card"><div class="brand-mark name-logo">D</div><p class="eyebrow">YOUR HOSTEL, SIMPLIFIED</p><h1 id="loginTitle">Welcome to DormEase</h1><p>Enter your student details to open your hostel dashboard.</p>
+    <form id="nameForm" class="login-form">
+      <div class="field"><label for="visitorName">Full name *</label><input id="visitorName" type="text" maxlength="60" placeholder="Enter your full name" autocomplete="name" required></div>
+      <div class="field"><label for="visitorEmail">College email *</label><input id="visitorEmail" type="email" maxlength="100" placeholder="name@college.edu" autocomplete="email" required></div>
+      <div class="form-grid">
+        <div class="field"><label for="visitorHostel">Hostel / Block *</label><input id="visitorHostel" type="text" maxlength="40" placeholder="e.g. Block A" required></div>
+        <div class="field"><label for="visitorRoom">Room number *</label><input id="visitorRoom" type="text" maxlength="20" placeholder="e.g. 204" required></div>
+      </div>
+      <div class="field"><label for="visitorLaundryId">Allotted Laundry ID *</label><input id="visitorLaundryId" type="text" inputmode="numeric" pattern="[0-9A-Za-z-]{1,20}" maxlength="20" placeholder="Enter your allotted ID (e.g. 136)" required><span class="hint">Use the unique ID already allotted to you by your hostel.</span></div>
+      <button class="btn btn-primary" type="submit">Continue to dashboard ↗</button>
+    </form>
+    <small>Demo login only. Your details are kept for this browser tab session; email ownership is not verified.</small>
+  </div>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <dialog id="detailDialog"><form method="dialog" class="dialog-card"><button class="close" aria-label="Close">×</button><div id="dialogContent"></div></form></dialog>

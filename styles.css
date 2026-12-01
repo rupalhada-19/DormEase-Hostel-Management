@@ -20,16 +20,55 @@
 .profile-info{min-width:0}
 @media(max-width:700px){.name-card{padding:26px 22px}}
 
-/* DormEase refreshed student portal */
-:root{--ink:#1d3035;--muted:#75868a;--line:#e5ecea;--bg:#f4f8f7;--navy:#173f43;--teal:#238f82;--teal-light:#e5f4f0;--shadow:0 12px 32px rgba(27,65,62,.055)}
-body{background:#f4f8f7;color:var(--ink)}
-.sidebar{background:#173f43;border:0;color:#fff;padding:27px 17px 18px}
-.brand{color:#fff;padding-bottom:42px}.brand small{color:#a7c2bd}.brand-mark{background:#b7e0d4;color:#174a45;box-shadow:none;border-radius:12px}
-.side-label{color:#91b0aa}.nav-item{color:#c1d5d0;padding:13px 14px}.nav-item:hover{background:#ffffff12;color:#fff}.nav-item.active{background:#e1f2ec;color:#17685e}
-.help-card{background:#ffffff12;color:#fff}.help-card p{color:#c2d7d2}.help-icon{background:#d8eee7;color:#17685e}.profile{border-color:#ffffff24}.profile small{color:#b3ccc6}.change-user{color:#9ee0d1}.avatar{background:#dcece7;color:#225c53}.online-dot{background:#73d5ac}
-.main{background:#f4f8f7}.topbar{height:76px;padding:0 40px;background:#fff}.content{padding:34px 40px 30px;max-width:1550px}.page-heading{margin-bottom:22px}.page-heading h1{font-size:30px;letter-spacing:-1px;color:#1a3538}.eyebrow{color:#238f82}.btn-primary{background:#218e81;box-shadow:0 6px 14px #218e8125}.btn-primary:hover{background:#176f66}.card{border:1px solid #e8efed;border-radius:17px;box-shadow:0 10px 28px rgba(23,63,67,.04)}.stats{gap:15px}.stat-card{padding:20px}.stat-number{color:#203b3e}.cleaning-hero{background:linear-gradient(135deg,#17474a,#28766e)}.student-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:#fff;border:1px solid #e7efec;border-radius:15px;margin:-3px 0 20px;box-shadow:var(--shadow);overflow:hidden}.student-strip>div{padding:15px 18px;border-right:1px solid #edf2f0;min-width:0}.student-strip>div:last-child{border-right:0}.student-strip span{display:block;color:#8b9b9b;font-size:9px;font-weight:800;letter-spacing:1px;margin-bottom:6px}.student-strip b{display:block;color:#294448;font-size:12px;overflow-wrap:anywhere}.quick-card{border:1px solid #e8efed;border-radius:14px;background:#fff;box-shadow:var(--shadow)}.quick-card:hover{border-color:#b8dcd3;transform:translateY(-2px)}
-.logout-btn{border:1px solid #e2ebe8;background:#fff;color:#54706c;border-radius:9px;padding:8px 12px;font-size:11px;font-weight:700}.logout-btn:hover{background:#f0f7f4;color:#176f66}.mobile-nav{display:none}
-.name-gate{background:rgba(13,43,43,.72);backdrop-filter:blur(8px)}.name-card{width:min(100%,465px);padding:32px;border-radius:23px;text-align:left;box-shadow:0 28px 90px rgba(10,38,38,.28)}.name-logo{margin:0 auto 15px}.name-card .eyebrow,.name-card h1,.name-card>p:not(.eyebrow){text-align:center}.name-card h1{font-size:27px;color:#1b3a3b}.name-card>p:not(.eyebrow){margin-bottom:23px}.name-card form{gap:13px}.login-field{display:grid;gap:6px;min-width:0}.login-field label{font-size:11px;font-weight:700;color:#415a5b}.login-field input{width:100%;min-width:0;border:1px solid #dce7e3;background:#fbfdfc;border-radius:10px;padding:12px 13px;color:#294143;outline:none;font-size:13px}.login-field input:focus{border-color:#4aab9b;box-shadow:0 0 0 3px #238f8218}.login-field small{font-size:10px;color:#839492;line-height:1.45}.login-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.login-submit{width:100%;margin-top:5px;padding:13px}.privacy-note{display:block;color:#8b9997;font-size:10px;line-height:1.55;margin-top:16px;text-align:center}.mobile-brand{color:#244448}.mobile-brand .brand-mark{background:#b7e0d4;color:#174a45}
-@media(max-width:1100px){.sidebar{width:220px}.main{margin-left:220px;width:calc(100% - 220px)}.content{padding:28px 25px}.topbar{padding:0 25px}.student-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.student-strip>div:nth-child(2){border-right:0}.student-strip>div:nth-child(-n+2){border-bottom:1px solid #edf2f0}}
-@media(max-width:700px){body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}.sidebar{height:59px;padding:11px 15px;background:#173f43}.brand{font-size:18px}.brand-mark{width:34px;height:34px}.main{margin:59px 0 0;width:100%;min-height:calc(100vh - 59px)}.topbar{height:52px;padding:0 15px}.top-actions{gap:8px}.topAvatar{display:none}.avatar.small{width:29px;height:29px}.logout-btn{padding:7px 9px;font-size:10px}.content{padding:22px 14px 25px}.page-heading{gap:13px}.page-heading h1{font-size:25px}.page-heading .btn{width:100%}.student-strip{margin:0 0 14px;grid-template-columns:repeat(2,minmax(0,1fr))}.student-strip>div{padding:12px}.student-strip b{font-size:11px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat-card{padding:13px 11px;gap:8px}.stat-icon{width:33px;height:33px}.stat-number{font-size:21px}.stat-label{font-size:10px}.stat-note{font-size:9px}.dashboard-grid,.split{grid-template-columns:1fr}.card{padding:14px;border-radius:14px}.quick-actions{grid-template-columns:1fr}.mobile-nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:30;left:0;right:0;bottom:0;padding:7px 6px calc(7px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e5ecea;box-shadow:0 -8px 24px rgba(20,55,52,.07)}.mobile-nav button{border:0;background:transparent;color:#80918e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:4px 2px;font-size:9px;font-weight:700}.mobile-nav button span{font-size:19px;line-height:1.2}.mobile-nav button.active{color:#198477}.mobile-nav button.active span{background:#e5f4f0;border-radius:9px;padding:3px 12px}.table-wrap table{min-width:520px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.login-row{grid-template-columns:1fr 1fr}.name-card{padding:25px 20px;border-radius:19px;max-height:calc(100dvh - 24px);overflow:auto}.name-card h1{font-size:24px}.name-card>p:not(.eyebrow){font-size:12px}.toast{left:14px;right:14px;bottom:calc(76px + env(safe-area-inset-bottom));text-align:center}footer{padding:14px;gap:7px}.cleaning-hero{min-height:245px}}
-@media(max-width:360px){.login-row{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.student-strip b{font-size:10px}}
+
+/* DormEase refreshed student login, uploaded service icons and dashboard customisation */
+:root{--accent-custom:#49b8a6}
+.btn-primary{background:var(--accent-custom)!important;border-color:var(--accent-custom)!important}
+.stat-icon.image-icon{display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stat-icon.image-icon img{width:76%;height:76%;object-fit:contain;display:block}
+.quick-card .stat-icon.image-icon{flex:0 0 46px}
+.name-gate{overflow-y:auto;padding:22px 14px}
+.login-card{width:min(100%,520px);max-height:calc(100vh - 36px);overflow-y:auto;text-align:left}
+.login-card .name-logo,.login-card>.eyebrow,.login-card>h1,.login-card>p{text-align:center;margin-left:auto;margin-right:auto}
+.login-card .login-form{display:grid;gap:13px;margin-top:22px}
+.login-card .form-grid{gap:12px}
+.login-card input{width:100%;min-height:46px}
+.login-card .btn{width:100%;min-height:48px;margin-top:4px}
+.login-card>small{display:block;text-align:center;line-height:1.5;margin-top:15px}
+.student-custom-card{margin-top:18px}
+.student-info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:4px 0 22px}
+.student-info-grid>div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px;min-width:0}
+.student-info-grid small{display:block;color:var(--muted);font-size:11px;margin-bottom:6px}
+.student-info-grid b{display:block;font-size:13px;overflow-wrap:anywhere}
+.customize-head{border-top:1px solid var(--line);padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.customize-head h2{font-size:16px;margin:0 0 5px}
+.customize-head p{font-size:12px;color:var(--muted);margin:0}
+.customize-panel{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:14px}
+.customize-panel[hidden]{display:none}
+.customize-close{position:absolute;right:12px;top:10px;border:0;background:transparent;color:var(--muted);font-size:28px;line-height:1;cursor:pointer;padding:3px 8px;border-radius:8px}
+.customize-close:hover{background:var(--line);color:var(--ink)}
+.customize-options{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-right:25px}
+.customize-options h3{font-size:13px;margin:0 0 11px}
+.theme-options{display:flex;flex-wrap:wrap;gap:8px}
+.theme-choice{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:var(--white);color:var(--ink);font-size:12px}
+.theme-choice.selected{border-color:var(--accent-custom);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent-custom) 20%,transparent)}
+.accent-options{display:flex;gap:11px;align-items:center;flex-wrap:wrap}
+.accent-swatch{width:29px;height:29px;border-radius:50%;background:var(--swatch);border:2px solid white;box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.accent-swatch.selected{box-shadow:0 0 0 2px var(--swatch),0 0 0 4px white}
+.customize-footer{border-top:1px solid var(--line);margin-top:17px;padding-top:12px}
+html[data-theme="dark"]{--ink:#edf2f7;--muted:#a6b1bf;--line:#354354;--bg:#141c27;--white:#1e2937;--shadow:0 10px 30px rgba(0,0,0,.2)}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .sidebar,html[data-theme="dark"] .card,html[data-theme="dark"] .topbar,html[data-theme="dark"] .name-card,html[data-theme="dark"] .dialog-card{background:var(--white);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .theme-choice{background:#263446;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#172231;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .student-info-grid>div,html[data-theme="dark"] .customize-panel{background:#172231;border-color:var(--line)}
+html[data-theme="dark"] .table-wrap{color:var(--ink)}
+html[data-theme="dark"] .name-gate{background:rgba(8,13,20,.84)}
+@media(max-width:760px){
+ .student-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .customize-options{grid-template-columns:1fr;gap:18px}
+ .customize-head{align-items:flex-start;flex-direction:column}
+ .customize-head .btn{width:100%}
+ .login-card{padding:25px 20px}
+ .login-card .form-grid{grid-template-columns:1fr}
+}
