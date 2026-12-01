@@ -16,7 +16,13 @@ let dashboardPrefs=loadPrefs();
 function readSessionStudent(){try{return JSON.parse(sessionStorage.getItem(USER_KEY))||{}}catch(e){return {}}}
 function loadPrefs(){try{return JSON.parse(localStorage.getItem(PREF_KEY))||{theme:'default',accent:'#49b8a6'}}catch(e){return {theme:'default',accent:'#49b8a6'}}}
 function savePrefs(){localStorage.setItem(PREF_KEY,JSON.stringify(dashboardPrefs));applyPrefs()}
-function applyPrefs(){document.documentElement.dataset.theme=dashboardPrefs.theme||'default';document.documentElement.style.setProperty('--accent-custom',dashboardPrefs.accent||'#49b8a6')}
+function applyPrefs(){
+  const accent=dashboardPrefs.accent||'#49b8a6';
+  document.documentElement.dataset.theme=dashboardPrefs.theme||'default';
+  document.documentElement.style.setProperty('--accent-custom',accent);
+  document.documentElement.style.setProperty('--accent-soft',accent+'20');
+  document.documentElement.style.setProperty('--accent-shadow',accent+'35');
+}
 function initials(name){return (name.trim().split(/\s+/).slice(0,2).map(part=>part[0]).join('')||'D').toUpperCase()}
 function setVisitorName(details){student=details;visitorName=details.name.trim();sessionStorage.setItem(USER_KEY,JSON.stringify(student));updateUserDisplay();document.getElementById('nameGate').classList.remove('visible')}
 function updateUserDisplay(){const first=visitorName.split(/\s+/)[0]||'Student';const full=visitorName||'Student';const initial=initials(full);const avatarIds=['profileAvatar','topAvatar'];avatarIds.forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=initial});const profile=document.getElementById('profileName');if(profile)profile.textContent=full;document.title='DormEase | '+first}

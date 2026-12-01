@@ -26,3 +26,8 @@ This is a front-end demonstration, not secure authentication. Email ownership is
 
 ## Design registration
 Keep dated copies of the UI and source. A new visual design does not automatically resolve any earlier public disclosure of the previous website. Check disclosure, GUI eligibility, classification and ownership with an Indian IP professional before filing.
+
+
+## Icon and accent update
+- Sidebar icon images have transparent backgrounds and use CSS masks, so their colour follows the selected dashboard accent in light and dark themes.
+- Accent colour updates the brand mark, active sidebar item, primary buttons, links, help icon, focus states and existing green/teal accents.

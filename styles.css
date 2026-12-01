@@ -75,4 +75,30 @@ html[data-theme="dark"] .name-gate{background:rgba(8,13,20,.84)}
 
 /* Uploaded custom icons: sidebar navigation only */
 .nav-item .nav-icon{width:20px;height:20px;flex:0 0 20px;display:inline-flex;align-items:center;justify-content:center}
-.nav-item .nav-icon img{display:block;width:19px;height:19px;object-fit:contain}
+
+
+/* Transparent uploaded icons: mask lets their colour follow the chosen accent */
+.nav-item .nav-icon{
+ width:20px;height:20px;flex:0 0 20px;display:inline-block;
+ background-color:var(--accent-custom);
+ -webkit-mask-image:var(--nav-icon);mask-image:var(--nav-icon);
+ -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+ -webkit-mask-position:center;mask-position:center;
+ -webkit-mask-size:contain;mask-size:contain;
+}
+.nav-item.active .nav-icon{background-color:var(--accent-custom)}
+/* Apply the chosen accent consistently to the existing green/teal UI details */
+.brand-mark{background:var(--accent-custom)!important;box-shadow:0 5px 12px var(--accent-shadow)!important}
+.nav-item.active{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
+.nav-item:hover{background:var(--accent-soft)}
+.eyebrow{color:var(--accent-custom)!important}
+.btn-primary{background:var(--accent-custom)!important;border-color:var(--accent-custom)!important;box-shadow:0 5px 12px var(--accent-shadow)!important}
+.btn-primary:hover{background:var(--accent-custom)!important;filter:brightness(.93)}
+.btn-light{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
+.text-link,.change-user{color:var(--accent-custom)!important}
+.help-icon{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
+.online-dot{background:var(--accent-custom)!important}
+.name-card input:focus{border-color:var(--accent-custom)!important;box-shadow:0 0 0 3px var(--accent-soft)!important}
+.theme-choice.selected{border-color:var(--accent-custom)!important;box-shadow:0 0 0 2px var(--accent-soft)!important}
+html[data-theme="dark"] .nav-item.active{background:var(--accent-soft)!important;color:var(--accent-custom)!important}
+html[data-theme="dark"] .nav-item:hover{background:var(--accent-soft)!important}
