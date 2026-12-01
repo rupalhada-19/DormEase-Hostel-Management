@@ -14,12 +14,12 @@
 - `index.html`
 - `styles.css`
 - `app.js`
-- `assets/icons/laundry-basket.webp`
-- `assets/icons/cleaning-service.webp`
-- `assets/icons/issue-warning.webp`
+- `laundry-basket.webp`
+- `cleaning-service.webp`
+- `issue-warning.webp`
 
 ## Publish to GitHub Pages
-Replace the corresponding files and upload the `assets` folder to the repository root (same level as `index.html`). Commit all files together. Keep folder names and paths unchanged.
+Replace the corresponding files and upload the three `.webp` icon files to the repository root (same level as `index.html`). Commit all files together. Keep folder names and paths unchanged.
 
 ## Prototype limitations
 This is a front-end demonstration, not secure authentication. Email ownership is not verified. The app does not connect to a hostel database or staff system; data remains local to the browser. The unique Laundry ID is collected as a student identifier but is not checked against an official roster. Theme preferences are saved locally.
