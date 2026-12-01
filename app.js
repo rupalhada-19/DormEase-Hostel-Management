@@ -45,9 +45,9 @@ function batchRows(){if(!state.batches.length)return `<tr><td colspan="5"><div c
 function dashboard(){let open=state.issues.filter(i=>i.status!=='Resolved').length;let pending=state.requests.filter(r=>r.status==='Pending').length;let next=state.schedules.slice().sort((a,b)=>a.date.localeCompare(b.date))[0];let nd=next?shortDay(next.date):{day:'—',month:'TBD'};
 return `${heading('YOUR HOSTEL, SIMPLIFIED',`Hi, ${esc(visitorName.split(/\s+/)[0]||'Student')}! 👋`,'Here’s a quick look at your laundry and room-cleaning services.','<button class="btn btn-primary" onclick="go(&#39;laundry&#39;)">＋ Add laundry batch</button>')}
 <div class="grid stats">
-<div class="card stat-card"><div class="stat-icon image-icon mint"><img src="assets/icons/laundry-basket.webp" alt="Laundry"></div><div><div class="stat-label">Laundry batches</div><div class="stat-number">${state.batches.length}</div><div class="stat-note"><strong>${state.batches.filter(b=>b.status!=='Confirmed').length}</strong> need attention</div></div></div>
-<div class="card stat-card"><div class="stat-icon image-icon lavender"><img src="assets/icons/cleaning-service.webp" alt="Cleaning"></div><div><div class="stat-label">Next cleaning</div><div class="stat-number" style="font-size:19px">${next?prettyDate(next.date).replace(', 2026',''):'Not set'}</div><div class="stat-note">${next?esc(next.time):'No schedule available'}</div></div></div>
-<div class="card stat-card"><div class="stat-icon image-icon peach"><img src="assets/icons/issue-warning.webp" alt="Report an issue"></div><div><div class="stat-label">Open issues</div><div class="stat-number">${open}</div><div class="stat-note">Laundry & cleaning concerns</div></div></div>
+<div class="card stat-card"><div class="stat-icon mint">◌</div><div><div class="stat-label">Laundry batches</div><div class="stat-number">${state.batches.length}</div><div class="stat-note"><strong>${state.batches.filter(b=>b.status!=='Confirmed').length}</strong> need attention</div></div></div>
+<div class="card stat-card"><div class="stat-icon lavender">⌂</div><div><div class="stat-label">Next cleaning</div><div class="stat-number" style="font-size:19px">${next?prettyDate(next.date).replace(', 2026',''):'Not set'}</div><div class="stat-note">${next?esc(next.time):'No schedule available'}</div></div></div>
+<div class="card stat-card"><div class="stat-icon peach">✳</div><div><div class="stat-label">Open issues</div><div class="stat-number">${open}</div><div class="stat-note">Laundry & cleaning concerns</div></div></div>
 <div class="card stat-card"><div class="stat-icon sky">↻</div><div><div class="stat-label">Pending requests</div><div class="stat-number">${pending}</div><div class="stat-note">Awaiting staff review</div></div></div>
 </div>
 <div class="grid dashboard-grid">
@@ -87,9 +87,9 @@ return `${heading('YOUR HOSTEL, SIMPLIFIED',`Hi, ${esc(visitorName.split(/\s+/)[
   </div>
 </div>
 <div class="grid quick-actions">
-<button class="quick-card" onclick="go('laundry')"><span class="stat-icon image-icon mint"><img src="assets/icons/laundry-basket.webp" alt=""></span><span><b>Track laundry</b><small>Verify your returned items</small></span></button>
-<button class="quick-card" onclick="go('cleaning')"><span class="stat-icon image-icon lavender"><img src="assets/icons/cleaning-service.webp" alt=""></span><span><b>Request a change</b><small>Reschedule or skip cleaning</small></span></button>
-<button class="quick-card" onclick="go('issues')"><span class="stat-icon image-icon peach"><img src="assets/icons/issue-warning.webp" alt=""></span><span><b>Report an issue</b><small>Let the service team know</small></span></button>
+<button class="quick-card" onclick="go('laundry')"><span class="stat-icon mint">◌</span><span><b>Track laundry</b><small>Verify your returned items</small></span></button>
+<button class="quick-card" onclick="go('cleaning')"><span class="stat-icon lavender">⌂</span><span><b>Request a change</b><small>Reschedule or skip cleaning</small></span></button>
+<button class="quick-card" onclick="go('issues')"><span class="stat-icon peach">✳</span><span><b>Report an issue</b><small>Let the service team know</small></span></button>
 </div>`}
 function laundry(){return `${heading('LAUNDRY SERVICES','Laundry tracking','Keep a simple record of every batch and check the return count.','<button class="btn btn-primary" onclick="document.getElementById(&#39;batchFormCard&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">＋ New batch</button>')}
 <div class="grid split"><div class="card"><div class="card-head"><div><h2>Your laundry batches</h2><p>Demo records are stored in this browser.</p></div></div><div class="table-wrap"><table><thead><tr><th>BATCH / DATE</th><th>SUBMITTED</th><th>RETURNED</th><th>STATUS</th><th></th></tr></thead><tbody>${batchRows()}</tbody></table></div></div>
